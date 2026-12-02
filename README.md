@@ -28,7 +28,10 @@ Also join [our Discord server][].  :-)
 | -------------------- | ------------- | -------- |
 | [Advent of Code][]   | December 2026 | Online   |
 
-Join the JU Kod leaderboard for [Advent of Code][]!
+[Advent of Code][] is a yearly advent calendar of programming puzzles:
+a new puzzle opens each day in December,
+and you can solve it in any programming language.
+Join the JU Kod leaderboard to compete, or just solve the puzzles to learn and have fun!
 The leaderboard code is on [our Discord server][].
 If you have any questions, ask there too.
 
