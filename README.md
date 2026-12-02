@@ -24,17 +24,18 @@ Also join [our Discord server][].  :-)
 
 ## Upcoming events
 
-| Event                        | Date                     | Time      | Location             |
-| ---------------------------- | ------------------------ | ----------| -------------------- |
-| [NCPC Info & Registration][] |   Friday, 18 September   |   13:00   |   E1029 Stora Enso   |
-| Final [Practice Workshop][]  |   Friday, 25 September   |   13:00   |   E1028 Husqvarna    |
-| __[NCPC @ JTH]__ | [Saturday, 3 October 2026](/ncpc2026) | [10:00](/ncpc2026) | [JTH](/ncpc2026) |
+| Event                | Date          | Location |
+| -------------------- | ------------- | -------- |
+| [Advent of Code][]   | December 2026 | Online   |
 
-You must [register](/ncpc2026#registration) to participate in the [NCPC @ JTH].
+[Advent of Code][] is a yearly advent calendar of programming puzzles:
+a new puzzle opens each day in December,
+and you can solve it in any programming language.
+Join the JU Kod leaderboard to compete, or just solve the puzzles to learn and have fun!
+The leaderboard code is on [our Discord server][].
+If you have any questions, ask there too.
 
-[NCPC Info & Registration]: /ncpc2026
-[NCPC @ JTH]: /ncpc2026
-[Practice Workshop]: https://jukod.github.io/workshop
+[Advent of Code]: https://adventofcode.com/2026
 
 
 ## Preparing for the NCPC
